@@ -11,8 +11,10 @@ LeetCode Mentor is an in-page chatbot that understands which problem you are on 
 - **Optimal Solution:** Study a well-commented solution after you've tried your best.
 - **Time & Space Complexity:** Understand the efficiency of the solution.
 
-![LeetCode Mentor Screenshot](<INSERT_YOUR_SCREENSHOT_URL_HERE>)
-*(Suggestion: Take a new, clean screenshot of your finished UI and upload it to your GitHub repository, then replace the text above with its link.)*
+![LeetCode Mentor Screenshot]
+
+<img width="1917" height="968" alt="Screenshot 2025-10-05 011155" src="https://github.com/user-attachments/assets/9a562ef6-acd6-479b-b250-f9412976a3c8" />
+
 
 ## Features
 - **Draggable & Resizable UI:** Adjust the chatbot's position and size to your liking.
@@ -40,7 +42,7 @@ The backend is responsible for communicating with the Gemini AI.
 **Steps:**
 1.  Clone this repository:
     ```bash
-    git clone [https://github.com/your-username/your-repository-name.git](https://github.com/your-username/your-repository-name.git)
+    git clone https://github.com/nawab-noddy/LeetCode-Mentor.git
     ```
 2.  Navigate to the backend directory:
     ```bash
